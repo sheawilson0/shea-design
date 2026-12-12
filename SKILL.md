@@ -71,6 +71,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Delight is wanted on success moments: a pop, a drawn tick, a little burst, a soft sound. Don't be shy there; stay quiet everywhere else.
 - To prompt a press, make the real element pulse gently rather than adding "Tap here" copy.
 - Numbers roll like NumberFlow: each digit slides once, no blur, no stepping.
+- In product films, let real product elements become part of the lettering. Give landings weight and bounce. Cut effects that don’t help tell the story.
 
 ## Pictures and characters
 
