@@ -86,6 +86,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 
 - Direct manipulation (drag, swipe, scrub, throw) beats picking from a row of option chips.
 - A swipe means "take me to the next one".
+- Compare music in chat. Let me switch tracks while the film keeps playing.
 - Right-click menus, keyboard shortcuts and a ⌘K search are welcome in tools.
 
 ## Copy
