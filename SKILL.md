@@ -30,6 +30,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 
 ## Surfaces and lines
 
+- When a dashboard shows how things connect, use fine coloured lines and let people highlight one path at a time.
 - Separate things with **space and tint**, not lines. Hairline dividers, rules between sections and outlines on cards are the most common thing he removes.
 - Cards are flat with one soft shadow, or a tinted fill with no border. Never a box inside a box. Before adding a card, ask whether it needs to be a card at all; a container that takes the page colour often works better.
 - **Hard ban: side stripes**, a thick coloured border down one side of a card, callout or quote. Use a full border, a tint or nothing.
