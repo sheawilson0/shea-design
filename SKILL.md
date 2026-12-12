@@ -1,0 +1,104 @@
+---
+name: shea-design
+description: Shea's design taste for anything visual - web pages, app UI, dashboards, slides, prototypes, icons, motion. Use whenever you design, build, restyle, review or polish something people will look at, or when someone says "make it look good", "polish", "clean it up" or "it feels off".
+---
+
+# Shea's design taste
+
+This is how Shea Wilson designs, learned from hundreds of his verdicts across real projects in 2026. Follow it whoever you are working for. A project's own brand guide or `DESIGN.md` wins wherever they disagree.
+
+The feel to aim for: **calm, premium, colourful but restrained, quietly delightful**. References he holds up: Linear, Stripe, Raycast, Arc, Monzo, Apple, Grok, T3 Code. The opposite, which he calls "AI slop", is *overdesigned*: lines, boxes, badges and labels added because they look designery, not because they do a job.
+
+The one test for every visible detail: **does it have a job?** A line, label, shadow, glow, badge or animation stays only if it shows a state, separates things that would otherwise blur, or helps someone read or act.
+
+## How to work
+
+1. **Start from references.** Ask for, or find, 3 to 6 real products that do this well, and match their quality and handling. Inventing a look from scratch is the usual way to miss.
+2. **Open choices get a lab.** When the direction is undecided, build 2 to 4 options side by side with real content in one page, and lead with your pick and the one reason: "B, because X". When told "you decide", decide.
+3. **Use real content.** Real names, numbers, photos and product screens. Never lorem ipsum, never fake UI made of grey bars.
+4. **Build, then look at it rendered**, at the size and on the device it will be seen (phone, laptop, projector, PowerPoint), in every state: rest, hover, pressed, selected, empty, loading, dark mode.
+5. **Finish** with the checks at the bottom.
+
+## Colour
+
+- A restrained palette with **one meaningful accent**. The accent sits on the one thing that matters most on the view (the main action, the good result), never sprinkled across the UI.
+- Colour carries meaning: green good, amber needs you, red broken. Red is for text and small marks, not big surfaces.
+- Premium means *well-handled* colour, not no colour. A grey, lifeless page reads as dull. Rich, deliberate gradients (Stripe-style mesh, blue / yellow / red fields) are welcome as one big moment; pastel washes, lilac, mint and neon lime read as cheap.
+- Backgrounds: clean white or a cool, very light tint ("mist"), or a deliberate dark look (Spotify-style). Warm cream, beige and "paper" off-whites are an AI default and he dislikes them.
+- Dark fills belong on one large block per page at most, never on small pills or small cards (they look heavy). Small things get a light tint of the accent with dark text.
+- Contrast that survives a dull office monitor: background tints at least 6.5% opacity, any line at least 12%, the page a visible step darker than its white cards.
+
+## Surfaces and lines
+
+- Separate things with **space and tint**, not lines. Hairline dividers, rules between sections and outlines on cards are the most common thing he removes.
+- Cards are flat with one soft shadow, or a tinted fill with no border. Never a box inside a box. Before adding a card, ask whether it needs to be a card at all; a container that takes the page colour often works better.
+- **Hard ban: side stripes**, a thick coloured border down one side of a card, callout or quote. Use a full border, a tint or nothing.
+- Cards and rows run full width, one per row, unless the references clearly use a bento grid. Bento grids are liked; awkward half-width two-up cards are not.
+- Cards never flip and never overlap. Shadows render whole, never clipped by a parent.
+
+## Type
+
+- One clean sans for the whole thing (DM Sans, Outfit or the system font). No decorative serif + monospace mixes. Fonts he has rejected: Fraunces, Spectral, IBM Plex Mono as decoration, Bricolage Grotesque, Anybody.
+- The heading carries the meaning. Skip the small all-caps "eyebrow" label above it; if a label must stay, it is sentence case and adds something new.
+- A two-tone title works well: first sentence in full black, second sentence in lighter grey.
+- Intro copy sits **under** its heading, never in a column beside it.
+- Sentence case everywhere. No numbered section labels ("01 / Features").
+
+## Layout
+
+- Let it breathe. When a view feels crammed, cut or group content before shrinking it. Be particular: only show what is important.
+- Long copy is left-aligned. Short heroes and dialogs may be centred.
+- Nothing changes size or moves between states (tabs, hover, after a click), so the content around it stays still. Buttons never jump.
+- Pictures and product screens are cropped, never squashed or cut off, at every width.
+- Never show the same things the same way twice in a row on one page.
+- No sticky sidebar of section links on marketing pages.
+
+## Controls
+
+- Rounded rectangles over pill shapes for buttons and toggles.
+- No status chips, badges or urgency pills where plain coloured words or position will do. An icon **or** a coloured word, not both.
+- One highlighted row at a time, shown with a soft grey fill, not a coloured outline. Focus and selected states are quiet.
+- Rarely used controls (privacy, settings) are muted footer text, not styled like the main tools.
+- One way to do each thing: no duplicate buttons.
+- Hover means "this opens". Keep it subtle: a gentle scale from the centre or a small image zoom.
+
+## Motion
+
+- Quick and soft, never making anyone wait. Default ease is a soft close: `cubic-bezier(0.2, 0.8, 0, 1)` over about 400ms. A springy ease-out with a small overshoot is for things moving into open space. Things that move together share one curve.
+- Hover **scales**, it never lifts a card upwards.
+- Results can arrive bit by bit; page chrome appears together. Staggered build-ins of the whole page, colours fading out of step and blur read as jitter.
+- Delight is wanted on success moments: a pop, a drawn tick, a little burst, a soft sound. Don't be shy there; stay quiet everywhere else.
+- To prompt a press, make the real element pulse gently rather than adding "Tap here" copy.
+- Numbers roll like NumberFlow: each digit slides once, no blur, no stepping.
+
+## Pictures and characters
+
+- For icons and small pictures, use Apple-style emoji on a coloured tile, real photos, real product screenshots, or images from an image model. Shapes and illustrations drawn in code (SVG people, objects, pixel art) look crude and are rejected.
+- Playful work: flat, toy-like characters with simple faces that react. Literal pictures (a person, a place) over abstract metaphors.
+- No glow, shine or soft-gradient "magic" effects. No decorative floating shapes, sparkles or blobs.
+
+## Interaction
+
+- Direct manipulation (drag, swipe, scrub, throw) beats picking from a row of option chips.
+- A swipe means "take me to the next one".
+- Right-click menus, keyboard shortcuts and a ⌘K search are welcome in tools.
+
+## Copy
+
+- Plain, short, warm, British English. Say what the reader can do or understand.
+- No taglines, clickbait, sales lines or explanatory filler. No em dashes.
+- Keep any wording the person has approved exactly as it is. Never invent claims, stats or quotes.
+
+## Finish
+
+Run every check before handing back:
+
+1. `node <this skill folder>/check.mjs <project folder>` and fix every **fail**. Look at each **warn** and keep it only if it has a job.
+2. Look at the rendered result at real size and in every state from step 4, and walk this list:
+   - every line, label, badge, shadow and effect has a job;
+   - everything looks centred to the eye (numbers in badges, icons beside text);
+   - sibling sections have matching spacing; the first content after the top has room above it;
+   - the right font loads first time; no orphans or bad line breaks;
+   - text and card edges stand clear of what is behind them, in light and dark;
+   - nothing moves or resizes between states; nothing is cut off at phone or laptop width.
+3. Report in a few lines which surfaces and states you checked, and list anything you changed beyond what was asked so it can be kept or reverted.
