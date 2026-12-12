@@ -75,7 +75,9 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 ## Pictures and characters
 
 - For icons and small pictures, use Apple-style emoji on a coloured tile, real photos, real product screenshots, or images from an image model. Shapes and illustrations drawn in code (SVG people, objects, pixel art) look crude and are rejected.
-- Playful work: flat, toy-like characters with simple faces that react. Literal pictures (a person, a place) over abstract metaphors.
+- Playful work: toy-like characters with simple faces that react, flat or softly lit glossy 3D. Literal pictures (a person, a place) over abstract metaphors.
+- A mascot in a moment (Duolingo widget style) sits on a full-bleed tile of one rich, saturated colour per moment, with props telling the story. Those pops of colour are loved.
+- A mascot keeps its exact silhouette in every picture. Feelings come from the face, props and pose, never from stretching, melting or reshaping the body.
 - No glow, shine or soft-gradient "magic" effects. No decorative floating shapes, sparkles or blobs.
 
 ## Interaction
