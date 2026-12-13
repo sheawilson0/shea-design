@@ -81,6 +81,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Playful work: toy-like characters with simple faces that react, flat or softly lit glossy 3D. Literal pictures (a person, a place) over abstract metaphors.
 - A mascot in a moment (Duolingo widget style) sits on a full-bleed tile of one rich, saturated colour per moment, with props telling the story. Those pops of colour are loved.
 - A mascot keeps its exact silhouette in every picture. Feelings come from the face, props and pose, never from stretching, melting or reshaping the body.
+- Show a companion in one place at a time. Keep everyday actions quiet and save bigger tricks for special moments or marketing.
 - Mascot moments are live and playable, the real coded character with real 3D props that react to a tap or drag, not illustrations or a film of them. Its hands and paws are the same material and glow as its body.
 - Props never hide a mascot's eyes or make it read as something else; if it stops looking like itself, drop the prop. In a success state it looks plainly happy, not puzzled or mesmerised.
 - No glow, shine or soft-gradient "magic" effects. No decorative floating shapes, sparkles or blobs.
