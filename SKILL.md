@@ -73,6 +73,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Numbers roll like NumberFlow: each digit slides once, no blur, no stepping.
 - When a mascot lands on a button or bar, let it dip under the weight and spring back with the mascot.
 - In product films, let real product elements become part of the lettering. Give landings weight and bounce. Cut effects that don’t help tell the story.
+- Make product films feel tactile. Match each sound to the weight and timing of the movement, with quiet gaps between. See [Grok Bot on Apple Watch](https://x.com/bot/status/2131129663707898296).
 
 ## Pictures and characters
 
