@@ -39,7 +39,8 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 
 ## Type
 
-- One clean sans for the whole thing (DM Sans, Outfit or the system font). No decorative serif + monospace mixes. Fonts he has rejected: Fraunces, Spectral, IBM Plex Mono as decoration, Bricolage Grotesque, Anybody.
+- In Excalidraw, use handwriting throughout and draw playful ticks and crosses to match.
+- Elsewhere, use one clean sans for the whole thing (DM Sans, Outfit or the system font). No decorative serif + monospace mixes. Fonts he has rejected: Fraunces, Spectral, IBM Plex Mono as decoration, Bricolage Grotesque, Anybody.
 - The heading carries the meaning. Skip the small all-caps "eyebrow" label above it; if a label must stay, it is sentence case and adds something new.
 - A two-tone title works well: first sentence in full black, second sentence in lighter grey.
 - Intro copy sits **under** its heading, never in a column beside it.
