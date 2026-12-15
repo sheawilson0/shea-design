@@ -36,6 +36,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - **Hard ban: side stripes**, a thick coloured border down one side of a card, callout or quote. Use a full border, a tint or nothing.
 - Cards and rows run full width, one per row, unless the references clearly use a bento grid. Bento grids are liked; awkward half-width two-up cards are not.
 - Cards never flip and never overlap. Shadows render whole, never clipped by a parent.
+- Liquid glass is loved over a photo, sky or rich gradient: a blurred, see-through panel with a lit rim, as on askstudio.ai.
 - Shapes inside a rounded container are concentric with it: one even inset all round, inner radius = outer radius minus the inset. Anything cut off inside a pill (waveform bars, a fade) follows the pill's curve, never a straight vertical edge.
 - A progress or countdown line is the container's own bottom rows, flush with the edge and clipped by its shape, never a thin line floating above it with a gap.
 
@@ -89,13 +90,14 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Show a companion in one place at a time. Keep everyday actions quiet and save bigger tricks for special moments or marketing.
 - Mascot moments are live and playable, the real coded character with real 3D props that react to a tap or drag, not illustrations or a film of them. Its hands and paws are the same material and glow as its body.
 - Props never hide a mascot's eyes or make it read as something else; if it stops looking like itself, drop the prop. In a success state it looks plainly happy, not puzzled or mesmerised.
-- No glow, shine or soft-gradient "magic" effects. No decorative floating shapes, sparkles or blobs.
+- No glow, shine or soft-gradient "magic" effects as decoration, and no floating shapes, sparkles or blobs. The one glow he loves: a soft light that travels and pulses round the edge of a glass control while it is live (playing, listening, working), as on askstudio.ai.
 
 ## Interaction
 
 - Direct manipulation (drag, swipe, scrub, throw) beats picking from a row of option chips.
 - Show an interaction by letting people drive it: hold the mouse or Space on a fake desktop to "talk", let go to see the result. Loved as a demo format.
 - A swipe means "take me to the next one".
+- Letting people listen instead of read is loved: a guide's voice in a small glass player on the page, one short clip per section, as on askstudio.ai.
 - Compare music in chat. Let me switch tracks while the film keeps playing.
 - Right-click menus, keyboard shortcuts and a ⌘K search are welcome in tools.
 
