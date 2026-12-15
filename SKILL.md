@@ -36,6 +36,8 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - **Hard ban: side stripes**, a thick coloured border down one side of a card, callout or quote. Use a full border, a tint or nothing.
 - Cards and rows run full width, one per row, unless the references clearly use a bento grid. Bento grids are liked; awkward half-width two-up cards are not.
 - Cards never flip and never overlap. Shadows render whole, never clipped by a parent.
+- Shapes inside a rounded container are concentric with it: one even inset all round, inner radius = outer radius minus the inset. Anything cut off inside a pill (waveform bars, a fade) follows the pill's curve, never a straight vertical edge.
+- A progress or countdown line is the container's own bottom rows, flush with the edge and clipped by its shape, never a thin line floating above it with a gap.
 
 ## Type
 
@@ -92,6 +94,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 ## Interaction
 
 - Direct manipulation (drag, swipe, scrub, throw) beats picking from a row of option chips.
+- Show an interaction by letting people drive it: hold the mouse or Space on a fake desktop to "talk", let go to see the result. Loved as a demo format.
 - A swipe means "take me to the next one".
 - Compare music in chat. Let me switch tracks while the film keeps playing.
 - Right-click menus, keyboard shortcuts and a ⌘K search are welcome in tools.
