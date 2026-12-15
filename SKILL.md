@@ -67,6 +67,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 ## Motion
 
 - Quick and soft, never making anyone wait. Default ease is a soft close: `cubic-bezier(0.2, 0.8, 0, 1)` over about 400ms. A springy ease-out with a small overshoot is for things moving into open space. Things that move together share one curve.
+- Loading lasts only as long as the work. No staged “thinking” or step-by-step processing show, and no text typing itself out; a quick, clear change of state is enough.
 - Hover **scales**, it never lifts a card upwards.
 - Results can arrive bit by bit; page chrome appears together. Staggered build-ins of the whole page, colours fading out of step and blur read as jitter.
 - Delight is wanted on success moments: a pop, a drawn tick, a little burst, a soft sound. Don't be shy there; stay quiet everywhere else.
