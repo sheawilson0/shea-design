@@ -72,6 +72,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Quick and soft, never making anyone wait. Default ease is a soft close: `cubic-bezier(0.2, 0.8, 0, 1)` over about 400ms. A springy ease-out with a small overshoot is for things moving into open space. Things that move together share one curve.
 - Loading lasts only as long as the work. No staged “thinking” or step-by-step processing show, and no text typing itself out; a quick, clear change of state is enough.
 - Hover **scales**, it never lifts a card upwards.
+- A live screen or picture on a page can rest tilted slightly away in perspective and tilt forward to face you on hover or when it is the thing being talked about. Loved; use it more.
 - Results can arrive bit by bit; page chrome appears together. Staggered build-ins of the whole page, colours fading out of step and blur read as jitter.
 - Delight is wanted on success moments: a pop, a drawn tick, a little burst, a soft sound. Don't be shy there; stay quiet everywhere else.
 - To prompt a press, make the real element pulse gently rather than adding "Tap here" copy.
@@ -98,6 +99,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Show an interaction by letting people drive it: hold the mouse or Space on a fake desktop to "talk", let go to see the result. Loved as a demo format.
 - A swipe means "take me to the next one".
 - Letting people listen instead of read is loved: a guide's voice in a small glass player on the page, one short clip per section, as on askstudio.ai.
+- Better still, the guide is a character on the page itself: he jumps between the headings and things he is talking about, the words make room for him, he tells it in his own words on the author's behalf, and you can skip between parts or ask him a question out loud. Loved, and wanted across the uni work.
 - Compare music in chat. Let me switch tracks while the film keeps playing.
 - Right-click menus, keyboard shortcuts and a ⌘K search are welcome in tools.
 
