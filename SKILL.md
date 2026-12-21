@@ -24,6 +24,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - A restrained palette with **one meaningful accent**. The accent sits on the one thing that matters most on the view (the main action, the good result), never sprinkled across the UI.
 - Colour carries meaning: green good, amber needs you, red broken. Red is for text and small marks, not big surfaces.
 - Premium means *well-handled* colour, not no colour. A grey, lifeless page reads as dull. Rich, deliberate gradients (Stripe-style mesh, blue / yellow / red fields) are welcome as one big moment; pastel washes, lilac, mint and neon lime read as cheap.
+- For opening shots and web intros, keep the title crisp and let warm and cool light spill through a soft haze with fine film grain, as in *Dune: Part One* and [Every’s Browser Company feature](https://every.to/p/the-browser-companys-next-act).
 - Backgrounds: clean white or a cool, very light tint ("mist"), or a deliberate dark look (Spotify-style). Warm cream, beige and "paper" off-whites are an AI default and he dislikes them.
 - Dark fills belong on one large block per page at most, never on small pills or small cards (they look heavy). Small things get a light tint of the accent with dark text.
 - Contrast that survives a dull office monitor: background tints at least 6.5% opacity, any line at least 12%, the page a visible step darker than its white cards.
@@ -95,7 +96,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Show a companion in one place at a time. Keep everyday actions quiet and save bigger tricks for special moments or marketing.
 - Mascot moments are live and playable, the real coded character with real 3D props that react to a tap or drag, not illustrations or a film of them. Its hands and paws are the same material and glow as its body.
 - Props never hide a mascot's eyes or make it read as something else; if it stops looking like itself, drop the prop. In a success state it looks plainly happy, not puzzled or mesmerised.
-- No glow, shine or soft-gradient "magic" effects as decoration, and no floating shapes, sparkles or blobs. The one glow he loves: a soft light that travels and pulses round the edge of a glass control while it is live (playing, listening, working), as on askstudio.ai.
+- No glow, shine or soft-gradient "magic" effects as decoration, and no floating shapes, sparkles or blobs. On glass controls, let a soft light travel and pulse round the edge while the control is live (playing, listening, working), as on askstudio.ai.
 
 ## Interaction
 
