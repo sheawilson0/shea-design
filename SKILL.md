@@ -14,6 +14,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 ## How to work
 
 1. **Start from references.** Ask for, or find, 3 to 6 real products that do this well, and match their quality and handling. Inventing a look from scratch is the usual way to miss.
+   - Use ardia.dev as a reference for beautiful layout, generous space and bold type. Leave the theme and scenery to the project.
 2. **Open choices get a lab.** When the direction is undecided, build 2 to 4 options side by side with real content in one page, and lead with your pick and the one reason: "B, because X". When told "you decide", decide.
 3. **Use real content.** Real names, numbers, photos and product screens. Never lorem ipsum, never fake UI made of grey bars.
 4. **Build, then look at it rendered**, at the size and on the device it will be seen (phone, laptop, projector, PowerPoint), in every state: rest, hover, pressed, selected, empty, loading, dark mode.
@@ -88,7 +89,6 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 
 ## Pictures and characters
 
-- For a playful homepage, let the scene reach into the controls, like the snow settling on the download button at ardia.dev.
 - For icons and small pictures, use Apple-style emoji on a coloured tile, real photos, real product screenshots, or images from an image model. Shapes and illustrations drawn in code (SVG people, objects, pixel art) look crude and are rejected.
 - Playful work: toy-like characters with simple faces that react, flat or softly lit glossy 3D. Literal pictures (a person, a place) over abstract metaphors.
 - A mascot in a moment (Duolingo widget style) sits on a full-bleed tile of one rich, saturated colour per moment, with props telling the story. Those pops of colour are loved.
