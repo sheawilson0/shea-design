@@ -55,6 +55,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Long copy is left-aligned. Short heroes and dialogs may be centred.
 - Nothing changes size or moves between states (tabs, hover, after a click), so the content around it stays still. Buttons never jump.
 - Pictures and product screens are cropped, never squashed or cut off, at every width.
+- When pairing another logo with Influential, lift the Influential wordmark slightly so the lettering looks vertically centred beside the other logo and the ×.
 - Never show the same things the same way twice in a row on one page.
 - No sticky sidebar of section links on marketing pages.
 
