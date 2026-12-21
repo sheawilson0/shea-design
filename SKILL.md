@@ -87,6 +87,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 
 ## Pictures and characters
 
+- For a playful homepage, let the scene reach into the controls, like the snow settling on the download button at ardia.dev.
 - For icons and small pictures, use Apple-style emoji on a coloured tile, real photos, real product screenshots, or images from an image model. Shapes and illustrations drawn in code (SVG people, objects, pixel art) look crude and are rejected.
 - Playful work: toy-like characters with simple faces that react, flat or softly lit glossy 3D. Literal pictures (a person, a place) over abstract metaphors.
 - A mascot in a moment (Duolingo widget style) sits on a full-bleed tile of one rich, saturated colour per moment, with props telling the story. Those pops of colour are loved.
