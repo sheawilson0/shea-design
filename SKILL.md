@@ -64,6 +64,8 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Rounded rectangles over pill shapes for buttons and toggles.
 - No status chips, badges or urgency pills where plain coloured words or position will do. An icon **or** a coloured word, not both.
 - One highlighted row at a time, shown with a soft grey fill, not a coloured outline. Focus and selected states are quiet.
+- Use a custom booking calendar that matches the page. Avoid the browser’s default date picker.
+- A clickable row presses as one, description included. On hover, turn the add or tick button white without an outline.
 - Rarely used controls (privacy, settings) are muted footer text, not styled like the main tools.
 - One way to do each thing: no duplicate buttons.
 - Hover means "this opens". Keep it subtle: a gentle scale from the centre or a small image zoom.
