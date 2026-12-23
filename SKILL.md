@@ -57,6 +57,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Long copy is left-aligned. Short heroes and dialogs may be centred.
 - Nothing changes size or moves between states (tabs, hover, after a click), so the content around it stays still. Buttons never jump.
 - Pictures and product screens are cropped, never squashed or cut off, at every width.
+- A heading and the thing it introduces fit on one screen together, so nobody scrolls past the title to see the cards.
 - Keep a logo shape to the logo and one or two big moments. Framing a whole page with it looks cool but feels forced.
 - When pairing another logo with Influential, lift the Influential wordmark slightly so the lettering looks vertically centred beside the other logo and the ×.
 - Never show the same things the same way twice in a row on one page.
@@ -92,6 +93,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 
 ## Pictures and characters
 
+- Show a phone in a plain case that matches the brand's colour. A camera dot or a realistic metal frame looks tacky.
 - For icons and small pictures, use Apple-style emoji on a coloured tile, real photos, real product screenshots, or images from an image model. Shapes and illustrations drawn in code (SVG people, objects, pixel art) look crude and are rejected.
 - Playful work: toy-like characters with simple faces that react, flat or softly lit glossy 3D. Literal pictures (a person, a place) over abstract metaphors.
 - A mascot in a moment (Duolingo widget style) sits on a full-bleed tile of one rich, saturated colour per moment, with props telling the story. Those pops of colour are loved.
