@@ -82,6 +82,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Results can arrive bit by bit; page chrome appears together. Staggered build-ins of the whole page, colours fading out of step and blur read as jitter.
 - Delight is wanted on success moments: a pop, a drawn tick, a little burst, a soft sound. Don't be shy there; stay quiet everywhere else.
 - To prompt a press, make the real element pulse gently rather than adding "Tap here" copy.
+- In a guided tour, the words and the mascot sit right beside the button they're about. They never cover that button, or what changes when it's pressed.
 - Numbers roll like NumberFlow: each digit slides once, no blur, no stepping.
 - When a mascot lands on a button or bar, let it dip under the weight and spring back with the mascot.
 - In product films, let real product elements become part of the lettering. Give landings weight and bounce. Cut effects that don’t help tell the story.
