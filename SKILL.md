@@ -57,6 +57,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Long copy is left-aligned. Short heroes and dialogs may be centred.
 - Nothing changes size or moves between states (tabs, hover, after a click), so the content around it stays still. Buttons never jump.
 - Pictures and product screens are cropped, never squashed or cut off, at every width.
+- Keep a logo shape to the logo and one or two big moments. Framing a whole page with it looks cool but feels forced.
 - When pairing another logo with Influential, lift the Influential wordmark slightly so the lettering looks vertically centred beside the other logo and the ×.
 - Never show the same things the same way twice in a row on one page.
 - No sticky sidebar of section links on marketing pages.
@@ -114,6 +115,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 
 - Plain, short, warm, British English. Say what the reader can do or understand.
 - No taglines, clickbait, sales lines or explanatory filler. No em dashes.
+- Add a subheading only when it says something the heading doesn't. Most sections need none.
 - Keep any wording the person has approved exactly as it is. Never invent claims, stats or quotes.
 
 ## Finish
