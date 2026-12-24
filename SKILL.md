@@ -97,6 +97,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - For icons and small pictures, use Apple-style emoji on a coloured tile, real photos, real product screenshots, or images from an image model. Shapes and illustrations drawn in code (SVG people, objects, pixel art) look crude and are rejected.
 - Playful work: toy-like characters with simple faces that react, flat or softly lit glossy 3D. Literal pictures (a person, a place) over abstract metaphors.
 - A mascot in a moment (Duolingo widget style) sits on a full-bleed tile of one rich, saturated colour per moment, with props telling the story. Those pops of colour are loved.
+- A logo works in light and dark. Draw each version so the character still looks like itself (eyes stay the dark part) instead of flipping the colours, and check a prop doesn't turn into a jacket or a book.
 - A mascot keeps its exact silhouette in every picture. Feelings come from the face, props and pose, never from stretching, melting or reshaping the body.
 - Show a companion in one place at a time. Keep everyday actions quiet and save bigger tricks for special moments or marketing.
 - Mascot moments are live and playable, the real coded character with real 3D props that react to a tap or drag, not illustrations or a film of them. Its hands and paws are the same material and glow as its body.
