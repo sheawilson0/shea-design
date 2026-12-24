@@ -73,6 +73,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - A clickable row presses as one, description included. On hover, turn the add or tick button white without an outline.
 - Rarely used controls (privacy, settings) are muted footer text, not styled like the main tools.
 - One way to do each thing: no duplicate buttons.
+- Not sure a control earns its place? Cut it.
 - Hover means "this opens". Keep it subtle: a gentle scale from the centre or a small image zoom.
 
 ## Motion
@@ -89,6 +90,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - On a colourful page, the next section can rise over the last one on a long, shallow curve instead of a straight edge. Liked.
 - Numbers roll like NumberFlow: each digit slides once, no blur, no stepping.
 - A mascot moves calmly: a slow glide that settles, never a quick jolt. Its reward animation plays small and to one side, so the next press never waits for it.
+- When a mascot picks up a prop, he stays the same character, the same size, in the same spot; only the prop appears. Never cut to a bigger or different version of him.
 - When a mascot lands on a button or bar, let it dip under the weight and spring back with the mascot.
 - In product films, let real product elements become part of the lettering. Give landings weight and bounce. Cut effects that don’t help tell the story.
 - In films, bring words in one at a time with the voice. Keep each word in its final position as the line builds.
