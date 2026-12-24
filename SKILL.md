@@ -86,6 +86,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - To prompt a press, make the real element pulse gently rather than adding "Tap here" copy.
 - In a guided tour, the words and the mascot sit right beside the button they're about. They never cover that button, or what changes when it's pressed.
 - Numbers roll like NumberFlow: each digit slides once, no blur, no stepping.
+- A mascot moves calmly: a slow glide that settles, never a quick jolt. Its reward animation plays small and to one side, so the next press never waits for it.
 - When a mascot lands on a button or bar, let it dip under the weight and spring back with the mascot.
 - In product films, let real product elements become part of the lettering. Give landings weight and bounce. Cut effects that don’t help tell the story.
 - In films, bring words in one at a time with the voice. Keep each word in its final position as the line builds.
@@ -120,6 +121,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - No taglines, clickbait, sales lines or explanatory filler. No em dashes.
 - Add a subheading only when it says something the heading doesn't. Most sections need none.
 - Keep any wording the person has approved exactly as it is. Never invent claims, stats or quotes.
+- Made-up people get real-looking photos and fresh names. No Theo.
 
 ## Finish
 
