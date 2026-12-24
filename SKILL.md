@@ -49,6 +49,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - The heading carries the meaning. Skip the small all-caps "eyebrow" label above it; if a label must stay, it is sentence case and adds something new.
 - A two-tone title works well: first sentence in full black, second sentence in lighter grey.
 - Intro copy sits **under** its heading, never in a column beside it.
+- Leave a clear gap between the page title and the first section heading. Stacked close together, they read as one lump.
 - Sentence case everywhere. No numbered section labels ("01 / Features").
 
 ## Layout
