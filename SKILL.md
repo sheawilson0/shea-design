@@ -39,7 +39,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Cards and rows run full width, one per row, unless the references clearly use a bento grid. Bento grids are liked; awkward half-width two-up cards are not.
 - Cards never flip and never overlap. Shadows render whole, never clipped by a parent.
 - Liquid glass is loved over a photo, sky or rich gradient: a blurred, see-through panel with a lit rim, as on askstudio.ai.
-- One light per control. A glow, a travelling edge and coloured text together read as overdesigned. For a small floating control, black glass that clears towards the bottom with one lit bottom edge is liked, as on Aqua Voice's pill (the exception to no dark pills).
+- One light per control. A glow, a travelling edge and coloured text together read as overdesigned. For a small floating control, black glass that clears towards the bottom with one lit bottom edge is liked, as on Aqua Voice's pill (the exception to no dark pills). Keep that light white, not coloured. In a Mac app, glass means Apple's real Liquid Glass, or Raycast's look, never a grey blur standing in for it.
 - Shapes inside a rounded container are concentric with it: one even inset all round, inner radius = outer radius minus the inset. Anything cut off inside a pill (waveform bars, a fade) follows the pill's curve, never a straight vertical edge.
 - A progress or countdown line is the container's own bottom rows, flush with the edge and clipped by its shape, never a thin line floating above it with a gap.
 
