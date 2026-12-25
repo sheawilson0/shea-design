@@ -9,6 +9,8 @@ This is how Shea Wilson designs, learned from hundreds of his verdicts across re
 
 The feel to aim for: **calm, premium, colourful but restrained, quietly delightful**. References he holds up: Linear, Stripe, Raycast, Arc, Monzo, Apple, Grok, T3 Code. The opposite, which he calls "AI slop", is *overdesigned*: lines, boxes, badges and labels added because they look designery, not because they do a job.
 
+Apple is the bar for quality and The Browser Company for character. Never make something look like an Apple product.
+
 The one test for every visible detail: **does it have a job?** A line, label, shadow, glow, badge or animation stays only if it shows a state, separates things that would otherwise blur, or helps someone read or act.
 
 ## How to work
@@ -38,6 +40,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - **Hard ban: side stripes**, a thick coloured border down one side of a card, callout or quote. Use a full border, a tint or nothing.
 - Cards and rows run full width, one per row, unless the references clearly use a bento grid. Bento grids are liked; awkward half-width two-up cards are not.
 - Cards never flip and never overlap. Shadows render whole, never clipped by a parent.
+- Keep an app on one surface. Drawers, sheets and cards stacked over each other read as too many layers, however smooth they are.
 - Liquid glass is loved over a photo, sky or rich gradient: a blurred, see-through panel with a lit rim, as on askstudio.ai.
 - One light per control. A glow, a travelling edge and coloured text together read as overdesigned. For a small floating control, black glass that clears towards the bottom with one lit bottom edge is liked, as on Aqua Voice's pill (the exception to no dark pills). Keep that light white, not coloured. In a Mac app, glass means Apple's real Liquid Glass, or Raycast's look, never a grey blur standing in for it. Clear is the favourite, frosted second; tinted or smoked glass was turned down.
 - Shapes inside a rounded container are concentric with it: one even inset all round, inner radius = outer radius minus the inset. Anything cut off inside a pill (waveform bars, a fade) follows the pill's curve, never a straight vertical edge.
@@ -56,6 +59,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 ## Layout
 
 - Let it breathe. When a view feels crammed, cut or group content before shrinking it. Be particular: only show what is important.
+- Space has to earn its place. A picture or a mascot goes behind or beside controls that are already there, never in a strip of its own that pushes the content down.
 - Long copy is left-aligned. Short heroes and dialogs may be centred.
 - Nothing changes size or moves between states (tabs, hover, after a click), so the content around it stays still. Buttons never jump.
 - Pictures and product screens are cropped, never squashed or cut off, at every width.
@@ -123,6 +127,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Better still, the guide is a character on the page itself: he jumps between the headings and things he is talking about, the words make room for him, he tells it in his own words on the author's behalf, and you can skip between parts or ask him a question out loud. Loved, and wanted across the uni work.
 - Compare music in chat. Let me switch tracks while the film keeps playing.
 - Right-click menus, keyboard shortcuts and a ⌘K search are welcome in tools.
+- A message that says the same thing every day shows for the first couple of days, then stops.
 
 ## Copy
 
