@@ -112,6 +112,8 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 
 ## Interaction
 
+- Show product work in motion with short loops and hands-on examples. Crop tall screens to the interaction so the visual balances the copy without padding it out.
+
 - Direct manipulation (drag, swipe, scrub, throw) beats picking from a row of option chips.
 - Show an interaction by letting people drive it: hold the mouse or Space on a fake desktop to "talk", let go to see the result. Loved as a demo format.
 - A swipe means "take me to the next one".
