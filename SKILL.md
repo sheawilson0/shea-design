@@ -113,8 +113,9 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 ## Interaction
 
 - Let product demos play on their own until I touch or drag something, then give me control straight away. Skip the video timeline and player controls.
+- Run the demo through the same controls the reader uses. Test taking over mid-action and check the demo leaves their choice alone.
+- When the page changes theme, switch the whole demo with it, including open drawers and artwork. Keep the reader’s place.
 - Crop tall screens to the interaction so the visual balances the copy without padding it out.
-
 - Direct manipulation (drag, swipe, scrub, throw) beats picking from a row of option chips.
 - Show an interaction by letting people drive it: hold the mouse or Space on a fake desktop to "talk", let go to see the result. Loved as a demo format.
 - A swipe means "take me to the next one".
