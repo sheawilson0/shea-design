@@ -52,6 +52,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 ## Type
 
 - For editorial work and presentations, look to Every and The Browser Company. Give the type character and use a recurring image only where it helps tell the story.
+- For editorial titles, try expressive italic serifs. Avoid Instrument Serif.
 - For covers, use Every’s The Browser Company’s Next Act as a benchmark for craft. Find the image and palette in the story itself.
 - In editorial work, try vivid red or cobalt blue. A shadow earns its place when it reveals a second meaning.
 - In Excalidraw, use handwriting throughout and draw playful ticks and crosses to match.
