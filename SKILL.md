@@ -50,7 +50,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 ## Type
 
 - For editorial work and presentations, look to Every and The Browser Company. Give the type character and use a recurring image only where it helps tell the story.
-- For covers, Every’s The Browser Company’s Next Act is the benchmark. Let the light suggest the shape.
+- For covers, use Every’s The Browser Company’s Next Act as a benchmark for craft. Find the image and palette in the story itself.
 - In Excalidraw, use handwriting throughout and draw playful ticks and crosses to match.
 - Elsewhere, use one clean sans for the whole thing (DM Sans, Outfit or the system font). No decorative serif + monospace mixes. Fonts he has rejected: Fraunces, Spectral, IBM Plex Mono as decoration, Bricolage Grotesque, Anybody.
 - The heading carries the meaning. Skip the small all-caps "eyebrow" label above it; if a label must stay, it is sentence case and adds something new.
