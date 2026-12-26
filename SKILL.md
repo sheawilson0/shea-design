@@ -18,6 +18,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 1. **Start from references.** Ask for, or find, 3 to 6 real products that do this well, and match their quality and handling. Inventing a look from scratch is the usual way to miss.
    - Use ardia.dev as a reference for beautiful layout, generous space and bold type. Leave the theme and scenery to the project.
 2. **Open choices get a lab.** When the direction is undecided, build 2 to 4 options side by side with real content in one page, and lead with your pick and the one reason: "B, because X". When told "you decide", decide.
+   - A board runs only the part on screen, three live frames at most, with a still behind each. Lots of live copies at once stutter and go blank.
 3. **Use real content.** Real names, numbers, photos and product screens. Never lorem ipsum, never fake UI made of grey bars.
 4. **Build, then look at it rendered**, at the size and on the device it will be seen (phone, laptop, projector, PowerPoint), in every state: rest, hover, pressed, selected, empty, loading, dark mode.
 5. **Finish** with the checks at the bottom.
@@ -38,6 +39,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - When a dashboard shows how things connect, use fine coloured lines and let people highlight one path at a time.
 - Separate things with **space and tint**, not lines. Hairline dividers, rules between sections and outlines on cards are the most common thing he removes.
 - Cards are flat with one soft shadow, or a tinted fill with no border. Never a box inside a box. Before adding a card, ask whether it needs to be a card at all; a container that takes the page colour often works better.
+- Count the containers. One sheet per screen is plenty: a side panel sits straight on the page background beside it, never as a card inside it.
 - **Hard ban: side stripes**, a thick coloured border down one side of a card, callout or quote. Use a full border, a tint or nothing.
 - Cards and rows run full width, one per row, unless the references clearly use a bento grid. Bento grids are liked; awkward half-width two-up cards are not.
 - Cards never flip and never overlap. Shadows render whole, never clipped by a parent.
@@ -81,6 +83,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - A clickable row presses as one, description included. On hover, turn the add or tick button white without an outline.
 - Rarely used controls (privacy, settings) are muted footer text, not styled like the main tools.
 - One way to do each thing: no duplicate buttons.
+- One visible button opens a feature and closes it again, always in the same corner. Don't stack tap, hold and drag on one thing: people can't guess three gestures.
 - Not sure a control earns its place? Cut it.
 - Hover means "this opens". Keep it subtle: a gentle scale from the centre or a small image zoom.
 
@@ -97,6 +100,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - In a guided tour, the words and the mascot sit right beside the button they're about. They never cover that button, or what changes when it's pressed.
 - On a colourful page, the next section can rise over the last one on a long, shallow curve instead of a straight edge. Liked.
 - Numbers roll like NumberFlow: each digit slides once, no blur, no stepping.
+- To point at a line of text, draw an underline along it in the accent's gradient with a faint wash behind. A solid marker block shouts over the words.
 - A mascot moves calmly: a slow glide that settles, never a quick jolt. Its reward animation plays small and to one side, so the next press never waits for it.
 - When a mascot picks up a prop, he stays the same character, the same size, in the same spot; only the prop appears. Never cut to a bigger or different version of him.
 - When a mascot lands on a button or bar, let it dip under the weight and spring back with the mascot.
