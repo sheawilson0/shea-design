@@ -81,6 +81,8 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 
 ## Controls
 
+- In text fields, the caret is enough. Skip blue focus outlines and hide scrollbars while writing. Keep a quiet keyboard focus cue on buttons.
+
 - Rounded rectangles over pill shapes for buttons and toggles.
 - No status chips, badges or urgency pills where plain coloured words or position will do. An icon **or** a coloured word, not both.
 - One highlighted row at a time, shown with a soft grey fill, not a coloured outline. Focus and selected states are quiet.
