@@ -17,7 +17,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 
 1. **Start from references.** Ask for, or find, 3 to 6 real products that do this well, and match their quality and handling. Inventing a look from scratch is the usual way to miss.
    - Use ardia.dev as a reference for beautiful layout, generous space and bold type. Leave the theme and scenery to the project.
-2. **Open choices get a lab.** When the direction is undecided, build 2 to 4 options side by side with real content in one page, and lead with your pick and the one reason: "B, because X". When told "you decide", decide.
+2. **Open choices get a lab.** When the direction is undecided, build 2 to 4 options side by side with real content in one page, and lead with your pick and the one reason: "B, because X". When told "you decide", decide. Don't let choices pile up: settle the small ones yourself and bring back about four, each side by side.
    - A board runs only the part on screen, three live frames at most, with a still behind each. Lots of live copies at once stutter and go blank.
 3. **Use real content.** Real names, numbers, photos and product screens. Never lorem ipsum, never fake UI made of grey bars.
 4. **Build, then look at it rendered**, at the size and on the device it will be seen (phone, laptop, projector, PowerPoint), in every state: rest, hover, pressed, selected, empty, loading, dark mode.
@@ -84,6 +84,8 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - A clickable row presses as one, description included. On hover, turn the add or tick button white without an outline.
 - Rarely used controls (privacy, settings) are muted footer text, not styled like the main tools.
 - One way to do each thing: no duplicate buttons.
+- Keep keyboard shortcuts out of sight until hover. Swap the button's icon for its key in the same spot, so nothing shifts.
+- A message with Undo never covers or moves the thing you'd use next. Doing the same action twice in a row needs no waiting.
 - One visible button opens a feature and closes it again, always in the same corner. Don't stack tap, hold and drag on one thing: people can't guess three gestures.
 - Not sure a control earns its place? Cut it.
 - Hover means "this opens". Keep it subtle: a gentle scale from the centre or a small image zoom.
