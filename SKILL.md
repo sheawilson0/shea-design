@@ -24,6 +24,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 
 ## Colour
 
+- An app starts in a plain black and white look with slightly cool greys. Colour themes are there to choose, never the default.
 - A restrained palette with **one meaningful accent**. The accent sits on the one thing that matters most on the view (the main action, the good result), never sprinkled across the UI.
 - Colour carries meaning: green good, amber needs you, red broken. Red is for text and small marks, not big surfaces.
 - Premium means *well-handled* colour, not no colour. A grey, lifeless page reads as dull. Rich, deliberate gradients (Stripe-style mesh, blue / yellow / red fields) are welcome as one big moment; pastel washes, lilac, mint and neon lime read as cheap.
@@ -114,6 +115,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Show a companion in one place at a time. Keep everyday actions quiet and save bigger tricks for special moments or marketing.
 - Mascot moments are live and playable, the real coded character with real 3D props that react to a tap or drag, not illustrations or a film of them. Its hands and paws are the same material and glow as its body.
 - Props never hide a mascot's eyes or make it read as something else; if it stops looking like itself, drop the prop. In a success state it looks plainly happy, not puzzled or mesmerised.
+- When you’re talking with a mascot, it sits top and centre of its own space, with the conversation under it.
 - No glow, shine or soft-gradient "magic" effects as decoration, and no floating shapes, sparkles or blobs. On glass controls, let a soft light travel and pulse round the edge while the control is live (playing, listening, working), as on askstudio.ai.
 
 ## Interaction
@@ -123,6 +125,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - When the page changes theme, switch the whole demo with it, including open drawers and artwork. Keep the reader’s place.
 - Crop tall screens to the interaction so the visual balances the copy without padding it out.
 - Direct manipulation (drag, swipe, scrub, throw) beats picking from a row of option chips.
+- While something is being dragged, show the real thing it’s about to become, faint and in its place, never an empty grey box. If it will replace something, it sits on top of what it’s replacing.
 - Show an interaction by letting people drive it: hold the mouse or Space on a fake desktop to "talk", let go to see the result. Loved as a demo format.
 - A swipe means "take me to the next one".
 - Letting people listen instead of read is loved: a guide's voice in a small glass player on the page, one short clip per section, as on askstudio.ai.
