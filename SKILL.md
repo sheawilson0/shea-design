@@ -19,6 +19,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
    - Use ardia.dev as a reference for beautiful layout, generous space and bold type. Leave the theme and scenery to the project.
 2. **Open choices get a lab.** When the direction is undecided, build 2 to 4 options side by side with real content in one page, and lead with your pick and the one reason: "B, because X". When told "you decide", decide. Don't let choices pile up: settle the small ones yourself and bring back about four, each side by side.
    - A board runs only the part on screen, three live frames at most, with a still behind each. Lots of live copies at once stutter and go blank.
+   - Settle the layout and how it works with the artwork switched off. Pictures and colour washes go on afterwards, as a layer that can be swapped.
 3. **Use real content.** Real names, numbers, photos and product screens. Never lorem ipsum, never fake UI made of grey bars.
 4. **Build, then look at it rendered**, at the size and on the device it will be seen (phone, laptop, projector, PowerPoint), in every state: rest, hover, pressed, selected, empty, loading, dark mode.
 5. **Finish** with the checks at the bottom.
@@ -85,7 +86,8 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - One highlighted row at a time, shown with a soft grey fill, not a coloured outline. Focus and selected states are quiet.
 - Use a custom booking calendar that matches the page. Avoid the browser’s default date picker.
 - A clickable row presses as one, description included. On hover, turn the add or tick button white without an outline.
-- Rarely used controls (privacy, settings) are muted footer text, not styled like the main tools.
+- Rarely used controls (privacy, settings) are muted footer text, not styled like the main tools. In an app, Settings still has its own button in plain sight, never tucked inside another menu.
+- The fewer places something can be, the better. The way back is always visible beside where you are.
 - One way to do each thing: no duplicate buttons. That goes for facts too: a draft, count or state is said once, not in a word, an icon and a heading.
 - When something is sent, moved or filed, it makes one trip to one place, and the gap it leaves closes quietly.
 - Keep keyboard shortcuts out of sight until hover. Swap the button's icon for its key in the same spot, so nothing shifts.
