@@ -90,7 +90,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - The fewer places something can be, the better. The way back is always visible beside where you are.
 - One way to do each thing: no duplicate buttons. That goes for facts too: a draft, count or state is said once, not in a word, an icon and a heading.
 - When something is sent, moved or filed, it makes one trip to one place, and the gap it leaves closes quietly.
-- Keep keyboard shortcuts out of sight until hover. Swap the button's icon for its key in the same spot, so nothing shifts.
+- Keep keyboard shortcuts out of sight until hover. Swap the button's icon for its key in the same spot, so nothing shifts. Only on the main page's buttons and the search bar: small coloured actions inside a list show just the word.
 - A message with Undo never covers or moves the thing you'd use next. Doing the same action twice in a row needs no waiting.
 - One visible button opens a feature and closes it again, always in the same corner. Don't stack tap, hold and drag on one thing: people can't guess three gestures.
 - Not sure a control earns its place? Cut it.
