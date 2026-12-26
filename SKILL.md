@@ -92,6 +92,8 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Rarely used controls (privacy, settings) are muted footer text, not styled like the main tools. In an app, Settings still has its own button in plain sight, never tucked inside another menu.
 - The fewer places something can be, the better. The way back is always visible beside where you are.
 - One way to do each thing: no duplicate buttons.
+- When an answer has one obvious next step, the answer is the button ("Not yet" opens the reply).
+- A list sorted cleverly always has one press back to plain newest first.
 - Something you only switch now and then (mailboxes, workspaces) stays small and plain at the edge, like the spaces in a browser. Never a selected-box behind a picture with its own spiky edge. That goes for facts too: a draft, count or state is said once, not in a word, an icon and a heading.
 - When something is sent, moved or filed, it makes one trip to one place, and the gap it leaves closes quietly.
 - Keep keyboard shortcuts out of sight until hover. Swap the button's icon for its key in the same spot, so nothing shifts. Only on the main page's buttons and the search bar: small coloured actions inside a list show just the word.
