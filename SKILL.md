@@ -142,6 +142,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - While something is being dragged, show the real thing it’s about to become, faint and in its place, never an empty grey box. If it will replace something, it sits on top of what it’s replacing.
 - Show an interaction by letting people drive it: hold the mouse or Space on a fake desktop to "talk", let go to see the result. Loved as a demo format.
 - A swipe means "take me to the next one".
+- Icons run the same way you swipe: sideways swipe, icons in a row. The open one's name sits right beside its own icon.
 - Letting people listen instead of read is loved: a guide's voice in a small glass player on the page, one short clip per section, as on askstudio.ai.
 - Better still, the guide is a character on the page itself: he jumps between the headings and things he is talking about, the words make room for him, he tells it in his own words on the author's behalf, and you can skip between parts or ask him a question out loud. Loved, and wanted across the uni work.
 - Compare music in chat. Let me switch tracks while the film keeps playing.
