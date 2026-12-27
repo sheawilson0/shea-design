@@ -117,6 +117,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - On a colourful page, the next section can rise over the last one on a long, shallow curve instead of a straight edge. Liked.
 - Numbers roll like NumberFlow: each digit slides once, no blur, no stepping.
 - To point at a line of text, draw an underline along it in the accent's gradient with a faint wash behind. A solid marker block shouts over the words.
+- Something that only breathes or drifts is drawn 15 to 30 times a second, on the same beat as everything else moving on the page. Off screen, hidden or with nothing to draw, its loop stops. A blink, a gesture or the pointer brings back every frame.
 - A mascot moves calmly: a slow glide that settles, never a quick jolt. Its reward animation plays small and to one side, so the next press never waits for it.
 - When a mascot picks up a prop, he stays the same character, the same size, in the same spot; only the prop appears. Never cut to a bigger or different version of him.
 - When a mascot lands on a button or bar, let it dip under the weight and spring back with the mascot.
