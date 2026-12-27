@@ -100,6 +100,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - A message with Undo never covers or moves the thing you'd use next. Doing the same action twice in a row needs no waiting.
 - One visible button opens a feature and closes it again, always in the same corner. Don't stack tap, hold and drag on one thing: people can't guess three gestures.
 - Not sure a control earns its place? Cut it.
+- What pointing at something tells you appears in one fixed line, or inside the thing itself. Small floating labels that cover the neighbours look like a mistake.
 - Hover means "this opens". Keep it subtle: a gentle scale from the centre or a small image zoom.
 
 ## Motion
