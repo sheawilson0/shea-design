@@ -146,6 +146,8 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Mascot moments are live and playable, the real coded character with real 3D props that react to a tap or drag, not illustrations or a film of them. Its hands and paws are the same material and glow as its body.
 - Props never hide a mascot's eyes or make it read as something else; if it stops looking like itself, drop the prop. In a success state it looks plainly happy, not puzzled or mesmerised.
 - When you’re talking with a mascot, it sits top and centre of its own space, with the conversation under it.
+- A mascot’s words go in one fixed place that’s already there. They never cover anything or make the page move.
+- An assistant learns from what people do, not from being told. What it makes on request is disposable: it appears on the spot and goes when closed, with nothing to save or manage.
 - No glow, shine or soft-gradient "magic" effects as decoration, and no floating shapes, sparkles or blobs. On glass controls, let a soft light travel and pulse round the edge while the control is live (playing, listening, working), as on askstudio.ai.
 
 ## Interaction
