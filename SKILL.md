@@ -116,6 +116,8 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - When a surface folds or tilts, the words printed on it go with it.
 - Pointing at a product's own object and watching it do its job (to-dos tick off, a count runs down, the pill talks) is loved.
 - When pieces stand in for a product, use its own buttons, rows and icons. A stock calendar tile or clock shows nothing of the product.
+- To show what a product does, use small previews of its real screens with something to look at (pictures, charts, rings). A row of dark pills with a line of text undersells it.
+- Pieces that circle or fly out of something stay in that thing's own space, never pushing into its neighbours.
 - Keep a mascot off a surface of its own colour. Put something light or the open sky behind it, or it disappears.
 - Results can arrive bit by bit; page chrome appears together. Staggered build-ins of the whole page, colours fading out of step and blur read as jitter.
 - Delight is wanted on success moments: a pop, a drawn tick, a little burst, a soft sound. Don't be shy there; stay quiet everywhere else.
