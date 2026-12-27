@@ -110,6 +110,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Loading lasts only as long as the work. No staged “thinking” or step-by-step processing show, and no text typing itself out; a quick, clear change of state is enough.
 - Hover **scales**, it never lifts a card upwards.
 - A live screen or picture on a page can rest tilted slightly away in perspective and tilt forward to face you on hover or when it is the thing being talked about. Loved; use it more.
+- A character sitting on a tilted screen still faces you straight on. Tilting it with the screen makes it look flat, and he finds it off-putting.
 - Results can arrive bit by bit; page chrome appears together. Staggered build-ins of the whole page, colours fading out of step and blur read as jitter.
 - Delight is wanted on success moments: a pop, a drawn tick, a little burst, a soft sound. Don't be shy there; stay quiet everywhere else.
 - To prompt a press, make the real element pulse gently rather than adding "Tap here" copy.
