@@ -89,6 +89,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - No status chips, badges or urgency pills where plain coloured words or position will do. An icon **or** a coloured word, not both.
 - Leave at least 2px between neighbouring hover and selection backgrounds so they never touch.
 - One highlighted row at a time, shown with a soft grey fill, not a coloured outline. Focus and selected states are quiet.
+- A selected row or tab stays its own shape. It never joins onto the panel beside it to make one connected surface; he hates that look.
 - Use a custom booking calendar that matches the page. Avoid the browser’s default date picker.
 - A clickable row presses as one, description included. On hover, turn the add or tick button white without an outline.
 - Rarely used controls (privacy, settings) are muted footer text, not styled like the main tools. In an app, Settings still has its own button in plain sight, never tucked inside another menu.
