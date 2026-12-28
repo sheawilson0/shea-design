@@ -97,6 +97,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - The fewer places something can be, the better. The way back is always visible beside where you are.
 - One way to do each thing: no duplicate buttons.
 - Ready-made answers are buttons, not circles beside words. Press to add, press again to take it back, and the box they land in never changes size.
+- When a box opens or folds, only its edge moves: the words inside hold still and get uncovered, and the main button (Send) never moves. If something needs room, the words give way.
 - Something long, like a reply, can rest as one line that hides its formatting. Click in to check the whole of it, and it folds back when you leave. Loved.
 - When an answer has one obvious next step, the answer is the button ("Not yet" opens the reply).
 - A list sorted cleverly always has one press back to plain newest first.
