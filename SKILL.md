@@ -75,6 +75,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Pictures and product screens are cropped, never squashed or cut off, at every width.
 - A picture behind an interface ends on purpose, with a real edge or a very long fade. It never fades out halfway through a control.
 - A box you write in keeps its full width. Buttons go above or below it, never beside it where they squash it.
+- A box you write in opens only as tall as its words, and quickly. No empty lines held open; its buttons can share the last line as long as the words never run under them.
 - A heading and the thing it introduces fit on one screen together, so nobody scrolls past the title to see the cards.
 - Keep a logo shape to the logo and one or two big moments. Framing a whole page with it looks cool but feels forced.
 - When pairing another logo with Influential, lift the Influential wordmark slightly so the lettering looks vertically centred beside the other logo and the ×.
