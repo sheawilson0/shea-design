@@ -101,6 +101,8 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Ready-made answers are buttons, not circles beside words. Press to add, press again to take it back, and the box they land in never changes size.
 - When a box opens or folds, only its edge moves: the words inside hold still and get uncovered, and the main button (Send) never moves. If something needs room, the words give way.
 - Something long, like a reply, can rest as one line that hides its formatting. Click in to check the whole of it, and it folds back when you leave. Loved.
+- When someone has to decide about something (a calendar, two colours, a time), put the thing itself right above the answers, and let either one move the other: press an answer and it changes, change it and the answer follows. "Really cool", "sick".
+- Buttons that do opposite things (Yes and No) need clear room between them, about 12px. At 4px, "the boxes are too close together".
 - When an answer has one obvious next step, the answer is the button ("Not yet" opens the reply).
 - A list sorted cleverly always has one press back to plain newest first.
 - Something you only switch now and then (mailboxes, workspaces) stays small and plain at the edge, like the spaces in a browser. Never a selected-box behind a picture with its own spiky edge. That goes for facts too: a draft, count or state is said once, not in a word, an icon and a heading.
