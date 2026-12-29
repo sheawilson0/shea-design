@@ -98,12 +98,12 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - A clickable row presses as one, description included. On hover, turn the add or tick button white without an outline.
 - Rarely used controls (privacy, settings) are muted footer text, not styled like the main tools. In an app, Settings still has its own button in plain sight, never tucked inside another menu.
 - The fewer places something can be, the better. The way back is always visible beside where you are.
-- One way to do each thing: no duplicate buttons.
-- Ready-made answers are buttons, not circles beside words. Press to add, press again to take it back, and the box they land in never changes size.
+- One way to do each thing: no duplicate buttons. If a picture already says it (a time dragged on a calendar), the buttons that repeat it go, and what you picked appears straight in the reply.
+- Ready-made answers are buttons, not circles beside words. Press to add, press again to take it back, and the box they land in never changes size. What’s chosen has a small cross on it, or nobody knows they can take it back.
 - When a box opens or folds, only its edge moves: the words inside hold still and get uncovered, and the main button (Send) never moves. If something needs room, the words give way.
 - Something long, like a reply, can rest as one line that hides its formatting. Click in to check the whole of it, and it folds back when you leave. Loved.
 - When someone has to decide about something (a calendar, two colours, a time), put the thing itself right above the answers, and let either one move the other: press an answer and it changes, change it and the answer follows. "Really cool", "sick".
-- Buttons that do opposite things (Yes and No) need clear room between them, about 12px. At 4px, "the boxes are too close together".
+- Buttons that do opposite things (Yes and No) need clear room between them, but stay small. Bigger ones in a list row take the room from the question you’re answering.
 - When an answer has one obvious next step, the answer is the button ("Not yet" opens the reply).
 - A list sorted cleverly always has one press back to plain newest first.
 - Something you only switch now and then (mailboxes, workspaces) stays small and plain at the edge, like the spaces in a browser. Never a selected-box behind a picture with its own spiky edge. That goes for facts too: a draft, count or state is said once, not in a word, an icon and a heading.
@@ -171,7 +171,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Run the demo through the same controls the reader uses. Test taking over mid-action and check the demo leaves their choice alone.
 - When the page changes theme, switch the whole demo with it, including open drawers and artwork. Keep the reader’s place.
 - Crop tall screens to the interaction so the visual balances the copy without padding it out.
-- Direct manipulation (drag, swipe, scrub, throw) beats picking from a row of option chips.
+- Direct manipulation (drag, swipe, scrub, throw) beats picking from a row of option chips. Something you can shrink must still be easy to grab and pull back.
 - While something is being dragged, show the real thing it’s about to become, faint and in its place, never an empty grey box. If it will replace something, it sits on top of what it’s replacing.
 - Show an interaction by letting people drive it: hold the mouse or Space on a fake desktop to "talk", let go to see the result. Loved as a demo format.
 - A swipe means "take me to the next one".
