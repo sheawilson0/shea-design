@@ -161,6 +161,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - An assistant’s suggestion looks like the rest of the app: one plain line with a small coloured icon. Never a gradient fill to show it came from AI.
 - An assistant’s suggestion says the action, then a few casual words of why: “Settle. Just a newsletter.” Loved, because it’s plain and reassuring. Pointing at it underlines the words it came from.
 - An assistant’s next step fits what’s open (reply, snooze, hand it over) and one key takes it. Loved: helpful without getting in the way.
+- Doing it yourself comes first and is what Return does. Ready-made suggestions wait underneath, one Tab down, so nobody has to get past them. A file drops into what’s already open, never onto a big drop area.
 - An assistant’s answer waits in grey until you take it, never filled in for you. Show the likeliest one, and offer up to three only when there’s a real choice.
 - Words that sit beside a wider box take no shape at all, or the box’s full width. A strip only as wide as its words looks terrible.
 - No glow, shine or soft-gradient "magic" effects as decoration, and no floating shapes, sparkles or blobs. On glass controls, let a soft light travel and pulse round the edge while the control is live (playing, listening, working), as on askstudio.ai.
