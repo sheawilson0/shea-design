@@ -73,6 +73,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Long copy is left-aligned. Short heroes and dialogs may be centred.
 - Nothing changes size or moves between states (tabs, hover, after a click), so the content around it stays still. Buttons never jump.
 - Pictures and product screens are cropped, never squashed or cut off, at every width.
+- An opened file fills a big window, like the Mac’s Preview. Never a small page or table sat in the top left corner.
 - A picture behind an interface ends on purpose, with a real edge or a very long fade. It never fades out halfway through a control.
 - A box you write in keeps its full width. Buttons go above or below it, never beside it where they squash it.
 - A box you write in opens only as tall as its words, and quickly. No empty lines held open; its buttons can share the last line as long as the words never run under them.
@@ -159,6 +160,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - An assistant learns from what people do, not from being told. What it makes on request is disposable: it appears on the spot and goes when closed, with nothing to save or manage.
 - An assistant’s suggestion looks like the rest of the app: one plain line with a small coloured icon. Never a gradient fill to show it came from AI.
 - An assistant’s suggestion says the action, then a few casual words of why: “Settle. Just a newsletter.” Loved, because it’s plain and reassuring. Pointing at it underlines the words it came from.
+- An assistant’s next step fits what’s open (reply, snooze, hand it over) and one key takes it. Loved: helpful without getting in the way.
 - An assistant’s answer waits in grey until you take it, never filled in for you. Show the likeliest one, and offer up to three only when there’s a real choice.
 - Words that sit beside a wider box take no shape at all, or the box’s full width. A strip only as wide as its words looks terrible.
 - No glow, shine or soft-gradient "magic" effects as decoration, and no floating shapes, sparkles or blobs. On glass controls, let a soft light travel and pulse round the edge while the control is live (playing, listening, working), as on askstudio.ai.
