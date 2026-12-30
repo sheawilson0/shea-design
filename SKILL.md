@@ -106,6 +106,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Buttons that do opposite things (Yes and No) need clear room between them, but stay small. Bigger ones in a list row take the room from the question you’re answering.
 - When an answer has one obvious next step, the answer is the button ("Not yet" opens the reply).
 - A list sorted cleverly always has one press back to plain newest first.
+- A sidebar of tasks is never just a list to read. Group it like T3 Code’s: what needs you on top, bright, with an icon and one coloured word saying why; everything else folded into one quiet line with a count, coming back up only when it needs you.
 - Something you only switch now and then (mailboxes, workspaces) stays small and plain at the edge, like the spaces in a browser. Never a selected-box behind a picture with its own spiky edge. That goes for facts too: a draft, count or state is said once, not in a word, an icon and a heading.
 - When something is sent, moved or filed, it makes one trip to one place, and the gap it leaves closes quietly. The whole row or card makes the trip, shrinking into its place with a small puff. Never just its picture.
 - Keep keyboard shortcuts out of sight until hover. Swap the button's icon for its key in the same spot, so nothing shifts. Only on the main page's buttons and the search bar: small coloured actions inside a list show just the word. A lone symbol never turns into another symbol (a + into an @ looks weird): it just gets darker.
