@@ -133,6 +133,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Delight is wanted on success moments: a pop, a drawn tick, a little burst, a soft sound. Don't be shy there; stay quiet everywhere else.
 - To prompt a press, make the real element pulse gently rather than adding "Tap here" copy.
 - In a guided tour, the words and the mascot sit right beside the button they're about. They never cover that button, or what changes when it's pressed.
+- Showing someone round something new, show what it helps them with and how that's different from the usual one, not every feature. Ease them in, and make it plain where each step is taking them. Short examples that play one after another are a good way to say what it is, and they never start “It… It… It…”.
 - On a colourful page, the next section can rise over the last one on a long, shallow curve instead of a straight edge. Liked.
 - Numbers roll like NumberFlow: each digit slides once, no blur, no stepping.
 - To point at a line of text, draw an underline along it in the accent's gradient with a faint wash behind. A solid marker block shouts over the words.
