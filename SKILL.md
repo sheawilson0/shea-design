@@ -46,7 +46,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Cards never flip and never overlap. Shadows render whole, never clipped by a parent.
 - Keep an app on one surface. Drawers, sheets and cards stacked over each other read as too many layers, however smooth they are.
 - Liquid glass is loved over a photo, sky or rich gradient: a blurred, see-through panel with a lit rim, as on askstudio.ai.
-- One light per control. A glow, a travelling edge and coloured text together read as overdesigned. For a small floating control, black glass that clears towards the bottom with one lit bottom edge is liked, as on Aqua Voice's pill (the exception to no dark pills). Keep that light white, not coloured. In a Mac app, glass means Apple's real Liquid Glass, or Raycast's look, never a grey blur standing in for it. Clear is the favourite, frosted second; tinted or smoked glass was turned down. Glass takes its lightness from what's behind it, light on a white page and dark on a dark one, and its edge is the glass bending the page with a fine glint, never a white glow.
+- One light per control. A glow, a travelling edge and coloured text together read as overdesigned. For a small floating control, black glass that clears towards the bottom with one lit bottom edge is liked, as on Aqua Voice's pill (the exception to no dark pills). Keep that light white, not coloured. In a Mac app, glass means Apple's real Liquid Glass, or Raycast's look, never a grey blur standing in for it. Clear is the favourite, frosted second; tinted or smoked glass was turned down. Glass takes its lightness from what's behind it, light on a white page and dark on a dark one, and its edge is the glass bending the page, with light caught on two opposite corners rather than a white glow round it. A soft glow under the control, like a lit shadow, is still liked.
 - Shapes inside a rounded container are concentric with it: one even inset all round, inner radius = outer radius minus the inset. Anything cut off inside a pill (waveform bars, a fade) follows the pill's curve, never a straight vertical edge.
 - A progress or countdown line is the container's own bottom rows, flush with the edge and clipped by its shape, never a thin line floating above it with a gap.
 
@@ -178,6 +178,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Crop tall screens to the interaction so the visual balances the copy without padding it out.
 - Direct manipulation (drag, swipe, scrub, throw) beats picking from a row of option chips. Something you can shrink must still be easy to grab and pull back.
 - While something is being dragged, show the real thing it’s about to become, faint and in its place, never an empty grey box. If it will replace something, it sits on top of what it’s replacing.
+- To show something that adapts, keep it still and slide different pages underneath it (white, a painting, dark, strong colour) while it does its job. Loved, as on Cadence's glass pill film.
 - Show an interaction by letting people drive it: hold the mouse or Space on a fake desktop to "talk", let go to see the result. Loved as a demo format.
 - A swipe means "take me to the next one".
 - Icons run the same way you swipe: sideways swipe, icons in a row. The open one's name sits right beside its own icon.
