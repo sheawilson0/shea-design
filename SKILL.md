@@ -146,6 +146,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - When a mascot picks up a prop, he stays the same character, the same size, in the same spot; only the prop appears. Never cut to a bigger or different version of him.
 - When a mascot lands on a button or bar, let it dip under the weight and spring back with the mascot.
 - In product films, let real product elements become part of the lettering. Give landings weight and bounce. Cut effects that don’t help tell the story.
+- A film for social opens on its best moment, never on the explanation. Then show what was asked for, typed and sent, then a short version that ends on a link people can open.
 - In films, bring words in one at a time with the voice. Keep each word in its final position as the line builds.
 - Make product films feel tactile. Match each sound to the weight and timing of the movement, with quiet gaps between. See [Grok Bot on Apple Watch](https://x.com/bot/status/2131129663707898296).
 
