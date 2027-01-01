@@ -132,6 +132,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Pieces that circle or fly out of something stay in that thing's own space, never pushing into its neighbours.
 - Keep a mascot off a surface of its own colour. Put something light or the open sky behind it, or it disappears.
 - Results can arrive bit by bit; page chrome appears together. Staggered build-ins of the whole page, colours fading out of step and blur read as jitter.
+- For a special occasion, turn someone’s own real record into the show: one light for each thing they did, over a place they know, set to music. Loved, as on the New Year fireworks.
 - Delight is wanted on success moments: a pop, a drawn tick, a little burst, a soft sound. Don't be shy there; stay quiet everywhere else.
 - To prompt a press, make the real element pulse gently rather than adding "Tap here" copy.
 - In a guided tour, the words and the mascot sit right beside the button they're about. They never cover that button, or what changes when it's pressed.
