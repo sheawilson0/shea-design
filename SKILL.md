@@ -190,6 +190,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Better still, the guide is a character on the page itself: he jumps between the headings and things he is talking about, the words make room for him, he tells it in his own words on the author's behalf, and you can skip between parts or ask him a question out loud. Loved, and wanted across the uni work.
 - Compare music in chat. Let me switch tracks while the film keeps playing.
 - Right-click menus, keyboard shortcuts and a ⌘K search are welcome in tools.
+- Search can be a small show: the picked result springs out of its project’s folder, under that project’s own sky. Really liked, as dynamic and unique, but not everything has to live in a folder.
 - A message that says the same thing every day shows for the first couple of days, then stops.
 
 ## Copy
