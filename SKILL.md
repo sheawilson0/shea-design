@@ -73,6 +73,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - In a working tool, give rows and groups room but stop well short of Superhuman, which he finds too minimal and too spaced out.
 - Space has to earn its place. A picture or a mascot goes behind or beside controls that are already there, never in a strip of its own that pushes the content down.
 - Long copy is left-aligned. Short heroes and dialogs may be centred.
+- Paragraphs on a wide page run its full width, or share it with something on purpose (a picture, a quote in a second column). A reading width that stops just past halfway looks cropped.
 - Nothing changes size or moves between states (tabs, hover, after a click), so the content around it stays still. Buttons never jump.
 - Pictures and product screens are cropped, never squashed or cut off, at every width.
 - An opened file fills a big window, like the Mac’s Preview. Never a small page or table sat in the top left corner.
