@@ -177,6 +177,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 ## Interaction
 
 - Let product demos play on their own until I touch or drag something, then give me control straight away. Skip the video timeline and player controls.
+- Show a change by playing it on the real thing: a pointer does the steps, what changed lights up, and one Replay button runs it again. Loved, as on the Helm review page, and useful for uni write-ups.
 - Run the demo through the same controls the reader uses. Test taking over mid-action and check the demo leaves their choice alone.
 - When the page changes theme, switch the whole demo with it, including open drawers and artwork. Keep the reader’s place.
 - Crop tall screens to the interaction so the visual balances the copy without padding it out.
