@@ -29,6 +29,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - An app starts in a plain black and white look with slightly cool greys. Colour themes are there to choose, never the default.
 - A restrained palette with **one meaningful accent**. The accent sits on the one thing that matters most on the view (the main action, the good result), never sprinkled across the UI.
 - Colour carries meaning: green good, amber needs you, red broken. Red is for text and small marks, not big surfaces.
+- The sky gradients behind his search results are the benchmark, loved as “really clean”: one warm light low down, rising through two or three rich colours into near-black, with fine grain.
 - Premium means *well-handled* colour, not no colour. A grey, lifeless page reads as dull. Rich, deliberate gradients (Stripe-style mesh, blue / yellow / red fields) are welcome as one big moment; pastel washes, lilac, mint and neon lime read as cheap.
 - For opening shots and web intros, keep the title crisp and let warm and cool light spill through a soft haze with fine film grain, as in *Dune: Part One* and [Every’s Browser Company feature](https://every.to/p/the-browser-companys-next-act).
 - Backgrounds: clean white or a cool, very light tint ("mist"), or a deliberate dark look (Spotify-style). Warm cream, beige and "paper" off-whites are an AI default and he dislikes them.
@@ -193,7 +194,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Better still, the guide is a character on the page itself: he jumps between the headings and things he is talking about, the words make room for him, he tells it in his own words on the author's behalf, and you can skip between parts or ask him a question out loud. Loved, and wanted across the uni work.
 - Compare music in chat. Let me switch tracks while the film keeps playing.
 - Right-click menus, keyboard shortcuts and a ⌘K search are welcome in tools.
-- Search can be a small show: the picked result springs out of its project’s folder, under that project’s own sky. Really liked, as dynamic and unique, but not everything has to live in a folder. Keep the bar and list looking like a normal search: he preferred that to a timeline, a wall of pictures and other bigger ideas.
+- Search can be a small show: the picked result springs out of its project’s folder, under that project’s own sky. Really liked, as dynamic and unique, but not everything has to live in a folder. Keep the bar and list looking like a normal search: he preferred that to a timeline, a wall of pictures and other bigger ideas. In the list, show one best match, large with its sentence, then a few plain titles grouped by what they are. Repeating the project, date and matching word on every row is overload.
 - A message that says the same thing every day shows for the first couple of days, then stops.
 
 ## Copy
