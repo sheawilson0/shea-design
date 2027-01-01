@@ -103,6 +103,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - One way to do each thing: no duplicate buttons. If a picture already says it (a time dragged on a calendar), the buttons that repeat it go, and what you picked appears straight in the reply.
 - Ready-made answers are buttons, not circles beside words. Press to add, press again to take it back, and the box they land in never changes size. What’s chosen has a small cross on it, or nobody knows they can take it back.
 - When a box opens or folds, only its edge moves: the words inside hold still and get uncovered, and the main button (Send) never moves. If something needs room, the words give way.
+- Never tuck someone’s own words out of sight to make room, even for a moment: it looks as if they’ve been deleted. Close up an empty line instead.
 - Something long, like a reply, can rest as one line that hides its formatting. Click in to check the whole of it, and it folds back when you leave. Loved.
 - When someone has to decide about something (a calendar, two colours, a time), put the thing itself right above the answers, and let either one move the other: press an answer and it changes, change it and the answer follows. "Really cool", "sick".
 - Buttons that do opposite things (Yes and No) need clear room between them, but stay small. Bigger ones in a list row take the room from the question you’re answering.
