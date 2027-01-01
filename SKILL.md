@@ -53,6 +53,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 
 ## Type
 
+- Start headings at the font’s own spacing. Check that letters stay distinct on laptop and phone, especially pairs like “ee” and “AI”.
 - For editorial work and presentations, look to Every and The Browser Company. Give the type character and use a recurring image only where it helps tell the story.
 - Save a soft upper-right glow for occasional dark editorial pages, as on Helm’s research page.
 - For editorial titles, try expressive italic serifs. Avoid Instrument Serif.
