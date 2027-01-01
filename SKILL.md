@@ -33,6 +33,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - For opening shots and web intros, keep the title crisp and let warm and cool light spill through a soft haze with fine film grain, as in *Dune: Part One* and [Every’s Browser Company feature](https://every.to/p/the-browser-companys-next-act).
 - Backgrounds: clean white or a cool, very light tint ("mist"), or a deliberate dark look (Spotify-style). Warm cream, beige and "paper" off-whites are an AI default and he dislikes them.
 - Dark fills belong on one large block per page at most, never on small pills or small cards (they look heavy). Small things get a light tint of the accent with dark text.
+- That light tint is for words. On small icon tiles in a list, a pale accent reads as grey and dull: show a real picture of each thing, or a small object in the full colour.
 - Contrast that survives a dull office monitor: background tints at least 6.5% opacity, any line at least 12%, the page a visible step darker than its white cards.
 
 ## Surfaces and lines
