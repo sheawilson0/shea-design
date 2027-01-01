@@ -125,7 +125,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - Quick and soft, never making anyone wait. Default ease is a soft close: `cubic-bezier(0.2, 0.8, 0, 1)` over about 400ms. A springy ease-out with a small overshoot is for things moving into open space. Things that move together share one curve.
 - Loading lasts only as long as the work. No staged “thinking” or step-by-step processing show, and no text typing itself out; a quick, clear change of state is enough.
 - Hover **scales**, it never lifts a card upwards.
-- A live screen or picture on a page can rest tilted slightly away in perspective and tilt forward to face you on hover or when it is the thing being talked about. Loved; use it more.
+- A live screen or picture on a page can rest tilted slightly away in perspective and tilt forward to face you on hover or when it is the thing being talked about. Loved; use it more. Not beside a list someone is reading, such as search: there it is a distraction, so keep it square and still.
 - A character sitting on a tilted screen still faces you straight on. Tilting it with the screen makes it look flat, and he finds it off-putting.
 - When a surface folds or tilts, the words printed on it go with it.
 - Pointing at a product's own object and watching it do its job (to-dos tick off, a count runs down, the pill talks) is loved.
