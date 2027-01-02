@@ -96,6 +96,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 - No status chips, badges or urgency pills where plain coloured words or position will do. An icon **or** a coloured word, not both.
 - Leave at least 2px between neighbouring hover and selection backgrounds so they never touch.
 - One highlighted row at a time, shown with a soft grey fill, not a coloured outline. Focus and selected states are quiet.
+- A number hanging off the corner of an outlined thing makes it look uneven. Keep the outline the same all round and show its name on hover.
 - A selected row or tab stays its own shape. It never joins onto the panel beside it to make one connected surface; he hates that look.
 - When every row of a menu says nearly the same thing, only the word that changes is bold (“Only **Leo**”). A list of people shows their faces, and the choice for everyone sits at the end nearest the button.
 - Use a custom booking calendar that matches the page. Avoid the browser’s default date picker.
@@ -181,6 +182,7 @@ The one test for every visible detail: **does it have a job?** A line, label, sh
 
 - Let product demos play on their own until I touch or drag something, then give me control straight away. Skip the video timeline and player controls.
 - Show a change by playing it on the real thing: a pointer does the steps, what changed lights up, and one Replay button runs it again. Loved, as on the Helm review page, and useful for uni write-ups.
+- An example app in a demo is one you’d want to use: a big photo or one bold colour, with a control that really works. An ugly example makes the product look bad.
 - Run the demo through the same controls the reader uses. Test taking over mid-action and check the demo leaves their choice alone.
 - When the page changes theme, switch the whole demo with it, including open drawers and artwork. Keep the reader’s place.
 - Crop tall screens to the interaction so the visual balances the copy without padding it out.
